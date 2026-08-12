@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Evaluación</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    ```
+    <div class="container">
+
+        <h2>🧸 Evaluación del Estudiante</h2>
+
+        <form method="POST">
+
+            <p><strong>👤 Estudiante</strong></p>
+            <select name="estudiante">
+                {% for s in students %}
+                <option value="{{ s['id'] }}">{{ s['nombre'] }}</option>
+                {% endfor %}
+            </select>
+
+            <p><strong>📢 Participación</strong></p>
+            <select name="participacion">
+                <option>🌟 Excelente</option>
+                <option>😊 Bueno</option>
+                <option>🟡 En proceso</option>
+            </select>
+
+            <p><strong>🧠 Comportamiento</strong></p>
+            <select name="comportamiento">
+                <option>🌟 Excelente</option>
+                <option>😊 Bueno</option>
+                <option>🟡 En proceso</option>
+            </select>
+
+            <p><strong>📚 Tareas</strong></p>
+            <select name="tareas">
+                <option>🌟 Excelente</option>
+                <option>😊 Bueno</option>
+                <option>🟡 En proceso</option>
+            </select>
+
+            <p><strong>💬 Observaciones</strong></p>
+            <textarea name="comentario" placeholder="Escribe aquí..."></textarea>
+
+            <button class="btn btn-blue" type="submit">💾 Guardar evaluación</button>
+
+        </form>
+
+        <a class="btn btn-green" href="/">🏠 Volver</a>
+
+    </div>
+    ```
+
+</body>
+
+</html>

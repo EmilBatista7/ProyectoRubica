@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sistema Escolar</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏫 Sistema Escolar Preescolar</h1>
+
+        <p style="text-align:center; color:#555;">
+            📚 Plataforma de evaluación infantil
+        </p>
+
+        <div style="text-align:center;">
+            <a class="btn btn-blue" href="/evaluar">🧸 Evaluar</a>
+            <a class="btn btn-green" href="/reportes">📊 Reportes</a>
+        </div>
+
+        <h3>👶 Estudiantes</h3>
+
+        <form method="POST" action="/agregar">
+            <input type="text" name="nombre" placeholder="Nuevo estudiante" required>
+            <button class="btn btn-blue" type="submit">➕ Agregar</button>
+        </form>
+
+        {% for s in students %}
+        <div class="card">
+            👤 <b>{{ s['nombre'] }}</b>
+
+            <div style="float:right;">
+                <a class="btn btn-blue" href="/estudiante/{{ s['id'] }}">📊</a>
+                <a class="btn btn-green" href="/boletin/{{ s['id'] }}">📄</a>
+                <a class="btn btn-red" href="/eliminar/{{ s['id'] }}">❌</a>
+            </div>
+        </div>
+        {% endfor %}
+
+    </div>
+
+</body>
+
+</html>

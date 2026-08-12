@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(240,248,255,0.9)),
+                url("https://images.unsplash.com/photo-1588072432836-e10032774350");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+/* 🧊 CONTENEDOR PRINCIPAL */
+.container {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 850px;
+    margin: 50px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* 🏷️ TITULOS */
+h1, h2 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* 🧭 BOTONES */
+.btn {
+    display: inline-block;
+    padding: 10px 14px;
+    margin: 5px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-red {
+    background: red;
+    color: white;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+
+.btn-blue {
+    background: linear-gradient(45deg, #74b9ff, #0984e3);
+}
+
+.btn-green {
+    background: linear-gradient(45deg, #55efc4, #00b894);
+}
+
+.btn-red {
+    background: linear-gradient(45deg, #ff7675, #d63031);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* 📦 TARJETAS */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ✏️ INPUTS */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #74b9ff;
+    box-shadow: 0 0 5px rgba(116,185,255,0.5);
+}

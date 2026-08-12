@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Reportes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    ```
+    <div class="container">
+
+        <h2>📊 Reportes de Evaluación</h2>
+
+        {% for e in evaluaciones %}
+        <div class="card">
+            👶 <b>{{ e['nombre'] }}</b><br><br>
+
+            🎯 Participación: {{ e['participacion'] }}<br>
+            🤝 Comportamiento: {{ e['comportamiento'] }}<br>
+            📚 Tareas: {{ e['tareas'] }}<br>
+            💬 {{ e['comentario'] }}<br><br>
+
+            <!-- Botón eliminar -->
+            <form method="POST" action="/eliminar/{{ e['id'] }}">
+                <button class="btn btn-red" type="submit">🗑️ Eliminar</button>
+            </form>
+        </div>
+        {% endfor %}
+
+        <a class="btn btn-green" href="/">🏠 Volver</a>
+
+    </div>
+    ```
+
+</body>
+
+</html>

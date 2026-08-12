@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Estudiante</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>👶 {{ estudiante['nombre'] }}</h2>
+
+        {% for e in evaluaciones %}
+        <div class="card">
+            🎯 {{ e['participacion'] }}<br>
+            🤝 {{ e['comportamiento'] }}<br>
+            📚 {{ e['tareas'] }}<br>
+            💬 {{ e['comentario'] }}
+        </div>
+        {% endfor %}
+
+        <a class="btn btn-green" href="/">🏠 Volver</a>
+
+    </div>
+
+</body>
+
+</html>
